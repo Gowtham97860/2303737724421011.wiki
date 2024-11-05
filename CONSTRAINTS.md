@@ -5,7 +5,11 @@ INSERT INTO em (emp_id,ename, job_desc, salary, pan) VALUES (1,'Aakash', 'Manage
 ![image](https://github.com/user-attachments/assets/31465144-d6e7-4ad4-a46f-9274d2f5f095)
 
 ERRORS
+
 SELECT * FROM em;
+
+![image](https://github.com/user-attachments/assets/14a2fb90-3eb1-48d7-90e5-0a2ab76bd9df)
+
 
 EXPLANATION
 PRIMARY KEY: Uniquely identifies each record in a table and cannot contain null values.
