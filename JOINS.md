@@ -20,6 +20,8 @@ SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Emplo
 ![image](https://github.com/user-attachments/assets/5567c53b-61eb-4ac1-b23d-b28ce18d5032)
 
 RIGHT JOIN
+
+
 SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Employees RIGHT JOIN Departments ON Employees.DeptID = Departments.DeptID;
 
 ![image](https://github.com/user-attachments/assets/81acb191-66b9-48d5-b2d7-77e1466954a5)
