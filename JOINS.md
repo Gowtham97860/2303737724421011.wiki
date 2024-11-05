@@ -17,7 +17,8 @@ SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Emplo
 RIGHT JOIN
 ![image](https://github.com/user-attachments/assets/81acb191-66b9-48d5-b2d7-77e1466954a5)
 EXPLANATION
-INNER JOIN: Returns rows with matching values in both tables.
+INNER JOIN: 
+Returns rows with matching values in both tables.
 LEFT JOIN: Returns all rows from the left table, with matched rows from the right or NULL if no match.
 RIGHT JOIN: Returns all rows from the right table, with matched rows from the left or NULL if no match.
 FULL OUTER JOIN: Returns all rows from both tables, with NULL for unmatched rows in either table.
