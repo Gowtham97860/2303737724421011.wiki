@@ -8,7 +8,7 @@ ERRORS
 
 SELECT * FROM em;
 
-![image](https://github.com/user-attachments/assets/14a2fb90-3eb1-48d7-90e5-0a2ab76bd9df)
+![image](https://github.com/user-attachments/assets/3f8b32c4-ba34-47e5-bc98-b7f6f45998fa)
 
 
 EXPLANATION
