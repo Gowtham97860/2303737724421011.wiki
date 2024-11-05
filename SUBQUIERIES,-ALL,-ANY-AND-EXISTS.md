@@ -24,4 +24,6 @@ SELECT name FROM home WHERE EXISTS (SELECT 1 FROM orders WHERE home.id = orders.
 
 EXPLANATION
 
-ALL: Requires a match with all values returned by the subquery. ANY: Requires a match with at least one value returned by the subquery. EXISTS: Checks for the existence of any records in the subquery that satisfy the condition.
+ALL: Requires a match with all values returned by the subquery. 
+ANY: Requires a match with at least one value returned by the subquery.
+EXISTS: Checks for the existence of any records in the subquery that satisfy the condition.
