@@ -1,4 +1,6 @@
 CREATE TABLE
+
+
 CREATE TABLE employes ( id INT PRIMARY KEY, name VARCHAR(50), jobdesp VARCHAR(100), salary DECIMAL(10, 2) );  INSERT INTO employes (id, name, jobdesp, salary) VALUES (1,'Deena', 'Software Engineer', 70000.00), (2, 'Mani', 'Data Analyst', 65000.00), (3, 'Kanesh', 'HR Manager', 60000.00), (4, 'Dharaneesh', 'Marketing Specialist', 55000.00), (5, 'Jana', 'Product Manager', 80000.00); select * from employes;  
 ![image](https://github.com/user-attachments/assets/37342364-50db-495f-ad9e-02bb9a0ab2d1)
 WHERE
